@@ -19,3 +19,6 @@ node_modules/
 frontend/dist/
 frontend/.env
 frontend/.env.local
+
+# Claude Code session worktrees
+.claude/worktrees/
