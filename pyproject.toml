@@ -9,27 +9,27 @@ packages = [{ include = "gauntlet", from = "src" }]
 [tool.poetry.dependencies]
 # Versions below are the ones this was actually built and tested against.
 python = "^3.13"
-anthropic = "^0.120"
-pandas = "^3.0"
-numpy = "^2.5"
-yfinance = "^1.5"
+anthropic = "^0.125"
+pandas = "^3.1"
+numpy = "^2.6"
+yfinance = "^1.9"
 pyarrow = "^25.0"
 pydantic = "^2.13"
-pydantic-settings = "^2.14"
-fastapi = "^0.141"
-uvicorn = { extras = ["standard"], version = "^0.52" }
-typer = "^0.27"
-sqlalchemy = "^2.0"
+pydantic-settings = "^2.16"
+fastapi = "^0.170"
+uvicorn = { extras = ["standard"], version = "^0.58" }
+typer = "^0.30"
+sqlalchemy = "^2.1"
 alembic = "^1.19"
 psycopg = {version = "^3.3", extras = ["binary"]}
-redis = "^8.1"
+redis = "^8.2"
 rq = "^2.10"
-clerk-backend-api = "^7.1"
+clerk-backend-api = "^7.3"
 
 [tool.poetry.group.dev.dependencies]
 pytest = "^9.0"
-ruff = "^0.8"
-fakeredis = "^2.37"
+ruff = "^0.17"
+fakeredis = "^2.42"
 
 [tool.poetry.scripts]
 gauntlet = "gauntlet.cli:app"
